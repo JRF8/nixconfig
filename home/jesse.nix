@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ inputs, pkgs, ... }:
 {
   home.username = "jesse";
   home.homeDirectory = "/home/jesse";
@@ -37,6 +37,23 @@
 
     initContent = ''
       PS1='%F{cyan}%n@%m%f %F{yellow}%~%f %# '
+    '';
+  };
+
+  programs.tmux = {
+    enable = true;
+    baseIndex = 1;
+    mouse = true;
+    terminal = "tmux-256color";
+
+    plugins = with pkgs.tmuxPlugins; [
+      vim-tmux-navigator
+    ];
+
+    extraConfig = ''
+      bind h split-window -v -c "#{pane_current_path}" 
+      bind v split-window -h -c "#{pane_current_path}" 
+      bind-key x kill-pane
     '';
   };
 
