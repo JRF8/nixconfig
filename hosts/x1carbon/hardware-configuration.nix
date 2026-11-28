@@ -52,6 +52,12 @@
     options = [ "subvol=@sbkeys" ];
   };
 
+  fileSystems."/etc/wireguard" = {
+    device = "/dev/disk/by-uuid/91e8b000-ba8f-483a-beef-e5421791cab9";
+    fsType = "btrfs";
+    options = [ "subvol=@wireguard" ];
+  };
+
   fileSystems."/boot" = {
     device = "/dev/disk/by-uuid/A08C-5A43";
     fsType = "vfat";

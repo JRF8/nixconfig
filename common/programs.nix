@@ -9,6 +9,7 @@ in
     brightnessctl
     pulseaudio
     playerctl
+    wireguard-tools
     # SDDM theme
     (pkgs.catppuccin-sddm.override {
       flavor = "mocha"; # latte | frappe | macchiato | mocha
