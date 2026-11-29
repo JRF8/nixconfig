@@ -51,5 +51,16 @@
           ./hosts/x1carbon/hostname.nix
         ];
       };
+      nixosConfigurations.sp3 = nixpkgs.lib.nixosSystem {
+        system = "x86_64-linux";
+        specialArgs = { inherit inputs; };
+        modules = [
+          lanzaboote.nixosModules.lanzaboote
+          ./common/configuration.nix
+          ./hosts/sp3/boot.nix
+          ./hosts/sp3/hardware-configuration.nix
+          ./hosts/sp3/hostname.nix
+        ];
+      };
     };
 }
