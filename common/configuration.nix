@@ -17,6 +17,7 @@
     ./programs.nix
     ./fonts.nix
     ./home-manager.nix
+    ./virtualisation.nix
   ];
 
   # Allow Unfree Packages
