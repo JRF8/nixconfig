@@ -23,6 +23,9 @@ in
     inputs.hymission.packages.${pkgs.stdenv.hostPlatform.system}.default
     # some icon theming
     papirus-icon-theme
+    # automount and thunar archiving
+    udiskie
+    file-roller
     # some LSP stuff for neovim
     nixd
     nixfmt
@@ -87,6 +90,17 @@ in
 
   # zsh
   programs.zsh.enable = true;
+
+  ## File management with thunar
+  programs.thunar = {
+    enable = true;
+    plugins = with pkgs.xfce; [
+      thunar-archive-plugin
+      thunar-volman
+    ];
+  };
+
+  programs.xfconf.enable = true;
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.

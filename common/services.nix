@@ -60,6 +60,10 @@
     openDefaultPorts = true;
   };
 
+  # Services needed by thunar
+  services.gvfs.enable = true; # for mounts, trash, network shares
+  services.tumbler.enable = true; # thumbnails
+
   # Enable the OpenSSH daemon.
   # services.openssh.enable = true;
 }
