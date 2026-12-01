@@ -149,11 +149,11 @@
     "hypr": {
       "flake": false,
       "locked": {
-        "lastModified": 1795705448,
-        "narHash": "sha256-Tf42iZr69bN6182VZbAGBZpouW6HhNfUbngZl9fWibg=",
+        "lastModified": 1796092638,
+        "narHash": "sha256-z+oPp+vUUnjEGI6KxMcbltcnOaTur22dXp5reDToLA8=",
         "owner": "jrf8",
         "repo": "hypr",
-        "rev": "68f483660a46b62ab0d955808ab70377ef8aab04",
+        "rev": "39589fef8e3cd178cbd0188fc5be444b779753ea",
         "type": "github"
       },
       "original": {
