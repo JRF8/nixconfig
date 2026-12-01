@@ -21,6 +21,10 @@
       url = "github:gfhdhytghd/hymission";
       inputs.hyprland.follows = "hyprland";
     };
+    NixVirt = {
+      url = "github:AshleyYakeley/NixVirt";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
   outputs =
     {
