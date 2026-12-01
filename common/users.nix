@@ -26,6 +26,7 @@
       mpv
       thunderbird
       calibre
+      freerdp
     ];
   };
 }
