@@ -57,4 +57,10 @@
     '';
   };
 
+  # Configuration for lua formattiong
+  xdg.configFile."stylua.toml".text = ''
+    indent_type = "Spaces"
+    indent_width = 2
+  '';
+  
 }
