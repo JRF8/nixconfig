@@ -10,6 +10,7 @@ in
     pulseaudio
     playerctl
     wireguard-tools
+    wl-clipboard
     # SDDM theme
     (pkgs.catppuccin-sddm.override {
       flavor = "mocha"; # latte | frappe | macchiato | mocha
@@ -35,6 +36,9 @@ in
     fd
     gcc
     tree-sitter
+    pyright
+    ruff
+    clang-tools
   ];
 
   # Enable Hyprland
