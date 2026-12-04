@@ -535,6 +535,22 @@
         "type": "github"
       }
     },
+    "nvim-config": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796179372,
+        "narHash": "sha256-RnMupp+671OKPinoEfkfDI+0o5uNFYiPs4xLqnOxfMs=",
+        "owner": "jrf8",
+        "repo": "nvim",
+        "rev": "43a95894982e814054229ac26029aa61cceeff1f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "jrf8",
+        "repo": "nvim",
+        "type": "github"
+      }
+    },
     "pre-commit": {
       "inputs": {
         "flake-compat": "flake-compat_2",
@@ -587,7 +603,8 @@
         "hypr": "hypr",
         "hyprland": "hyprland",
         "lanzaboote": "lanzaboote",
-        "nixpkgs": "nixpkgs_2"
+        "nixpkgs": "nixpkgs_2",
+        "nvim-config": "nvim-config"
       }
     },
     "rust-overlay": {

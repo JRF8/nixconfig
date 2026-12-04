@@ -84,14 +84,6 @@ in
     };
   };
 
-  # Neovim setup and LSP
-  programs.neovim = {
-    enable = true;
-    defaultEditor = true;
-    viAlias = true;
-    vimAlias = true;
-  };
-
   # zsh
   programs.zsh.enable = true;
 

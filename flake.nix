@@ -25,6 +25,10 @@
       url = "github:AshleyYakeley/NixVirt";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    nvim-config = {
+      url = "github:jrf8/nvim";
+      flake = false;
+    };
   };
   outputs =
     {

@@ -62,5 +62,16 @@
     indent_type = "Spaces"
     indent_width = 2
   '';
+
+  # neovim
+  xdg.configFile."nvim" = {
+    source = inputs.nvim-config;
+    recursive = true;
+  };
+
+  programs.neovim = {
+    enable = true;
+    defaultEditor = true;
+  };
   
 }
