@@ -27,11 +27,11 @@
 
 stdenv.mkDerivation {
   pname = "flexbv";
-  version = "6.0450";
+  version = "6.0491";
 
   src = fetchurl {
-    url = "https://pldaniels.com/flexbv6/releases/flexbv-std-6.0450-linux-x86_64.tar.gz";
-    hash = "sha256-z/YZIz7nTscx9l3D912XyChvgJhw6uyJ6ONUIQqKw6M=";
+    url = "https://pldaniels.com/flexbv6/releases/flexbv-std-6.0491-linux-x86_64.tar.gz";
+    hash = "sha256-lFD2XfZ1gst31++5YBDwWVD/U6DC/lqCD8oJEnzCIuU=";
   };
 
   nativeBuildInputs = [
