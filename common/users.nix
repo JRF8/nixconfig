@@ -27,6 +27,7 @@
       thunderbird
       calibre
       freerdp
+      signal-desktop
     ];
   };
 }
