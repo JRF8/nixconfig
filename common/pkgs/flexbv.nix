@@ -23,6 +23,8 @@
   gtk3,
   glib,
   alsa-lib,
+  dbus,
+  zenity,
 }:
 
 stdenv.mkDerivation {
@@ -68,6 +70,7 @@ stdenv.mkDerivation {
     vulkan-loader
     libxkbcommon
     wayland
+    (lib.getLib dbus)
   ];
 
   autoPatchelfIgnoreMissingDeps = [
@@ -86,13 +89,15 @@ stdenv.mkDerivation {
     install -m755 libpdfium.so    $out/libexec/flexbv/
 
     makeWrapper $out/libexec/flexbv/flexbv $out/bin/flexbv \
-      --prefix LD_LIBRARY_PATH : ${
+      --prefix LD_LIBRARY_PATH : "${
         lib.makeLibraryPath [
           libGL
           libglvnd
           vulkan-loader
+          dbus
         ]
-      }:$out/libexec/flexbv
+      }:$out/libexec/flexbv" \
+      --prefix PATH : "${lib.makeBinPath [ zenity ]}"
 
     cp -r share $out/share
     sed -i "s|^Exec=.*|Exec=$out/bin/flexbv %f|" $out/share/applications/flexbv.desktop
