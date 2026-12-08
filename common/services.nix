@@ -66,4 +66,9 @@
 
   # Enable the OpenSSH daemon.
   # services.openssh.enable = true;
+
+
+  ## Fingerprint
+  services.fprintd.enable = true;
+
 }
