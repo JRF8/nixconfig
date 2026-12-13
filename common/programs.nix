@@ -39,6 +39,7 @@ in
     pyright
     ruff
     clang-tools
+    android-tools
   ];
 
   # Enable Hyprland
